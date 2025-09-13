@@ -1,0 +1,17 @@
+# Ignore all data folders and contents
+Data/
+laneseg_label_w16_test/
+*.mp4
+*.jpg
+*.txt
+
+# Ignore Python cache and model files
+__pycache__/
+*.pyc
+
+# Ignore Jupyter and matplotlib cache
+.ipynb_checkpoints/
+.matplotlib/
+
+# Ignore VS Code settings
+.vscode/
